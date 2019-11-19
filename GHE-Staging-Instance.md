@@ -10,3 +10,7 @@ _* practice importing migration data_
 * _External scripts or software that use the GitHub Enterprise Server API_
 * _External SMTP server for email notifications_
 
+
+* _Take backup of Production instance_
+* _Setup new instance staging instance_
+* _Restore data into staging instance and check_
