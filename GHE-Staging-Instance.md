@@ -1,4 +1,4 @@
-You can create Staging Instance to
+**You can create Staging Instance to**
 
 _* test new GitHub Enterprise Server updates_
 
