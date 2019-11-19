@@ -11,6 +11,6 @@ _* practice importing migration data_
 * _External SMTP server for email notifications_
 
 
-* Take backup of Production instance
-* Setup new instance staging instance
-* estore data into staging instance and check
+     * Take backup of Production instance
+     * Setup new instance staging instance
+     * estore data into staging instance and check
